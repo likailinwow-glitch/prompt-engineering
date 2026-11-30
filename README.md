@@ -84,3 +84,4 @@ A short hook line, 2–3 bullet benefits, and a closing CTA.
 | --- | --- |
 | [`README.md`](./README.md) | This guide: principles, template, and techniques. |
 | [`prompts.md`](./prompts.md) | Reusable prompts organized by common scenarios. |
+| [`record-extraction.md`](./record-extraction.md) | Structured fact-extraction specification: 8-field record schema, rules, and self-check. |
